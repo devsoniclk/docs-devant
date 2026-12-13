@@ -191,6 +191,7 @@ plugins:
         lang: ['en']
     - open-in-new-tab
     - markdownextradata
+    - glightbox
 
     - exclude:
           glob:
